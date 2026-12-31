@@ -429,7 +429,7 @@ def main():
     signal.signal(signal.SIGINT, signal.SIG_IGN)  # Do not let Ctrl+C interrupt an update.
     app = QApplication(sys.argv)
     app.setApplicationName("Aero Update")
-    app.setDesktopFileName("aero-update")
+    app.setDesktopFileName("Aero Update")
     apply_windows7_font(app)
     window = UpdateWindow()
     window.show()
