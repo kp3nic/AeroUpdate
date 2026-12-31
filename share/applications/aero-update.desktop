@@ -1,0 +1,9 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=Aero Update
+Comment=System Update
+Exec=python3 /usr/share/aero-update/main.py
+Icon=/usr/share/aero-update/icon/AeroIcon.png
+Terminal=false
+Categories=System;
