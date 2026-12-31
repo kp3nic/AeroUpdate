@@ -17,8 +17,8 @@ from PyQt6.QtWidgets import QAbstractButton, QApplication, QWidget
 BASE_DIR = os.path.expanduser("/usr/share/aero-update")
 VIDEO_PATH = os.path.join(BASE_DIR, "video", "windows-vista-aero.mp4")
 LOGO_PATH = os.path.join(BASE_DIR, "image", "windows-vista.png")
-MUSIC_PATH = os.path.join(BASE_DIR, "audio", "WindowsUpdate.mp3")
-APP_ICO = os.path.join(BASE_DIR, "icon", "win7update.png")
+MUSIC_PATH = os.path.join(BASE_DIR, "audio", "AeroAudio.mp3")
+APP_ICO = os.path.join(BASE_DIR, "icon", "AeroIcon.png")
 
 SIZE = 600
 ANSI = re.compile(r"\x1b\[[0-9;?]*[A-Za-z]")
@@ -429,7 +429,7 @@ def main():
     signal.signal(signal.SIGINT, signal.SIG_IGN)  # Do not let Ctrl+C interrupt an update.
     app = QApplication(sys.argv)
     app.setApplicationName("Aero Update")
-    app.setDesktopFileName("windows7-update")
+    app.setDesktopFileName("aero-update")
     apply_windows7_font(app)
     window = UpdateWindow()
     window.show()
